@@ -13,6 +13,8 @@ Features
 - 📱 Simple and user-friendly interface
 - 🚀 Lightweight and easy to use
 
+screenshot's 
+
 Download
 
 Download the latest version of Volt Sense from the Releases section.
