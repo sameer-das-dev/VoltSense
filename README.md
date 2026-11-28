@@ -14,6 +14,9 @@ Features
 - 🚀 Lightweight and easy to use
 
 screenshot's 
+https://github.com/sameer-das-dev/VoltSense/blob/main/Screenshot%202026-11-28%20161747.png
+https://github.com/sameer-das-dev/VoltSense/blob/main/Screenshot%202026-11-28%20161845.png
+
 
 Download
 
