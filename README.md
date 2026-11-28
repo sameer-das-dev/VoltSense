@@ -1,2 +1,32 @@
-# VoltSense
-A smart and lightweight Android application designed to monitor battery status, charging information, battery health, and device power usage through a clean and user-friendly interface.
+Volt Sense ⚡
+
+Smart Battery Monitoring App for Android
+
+Volt Sense is a simple and smart battery monitoring app designed to help users keep track of their device's battery information and charging status.
+
+Features
+
+- 🔋 Battery level monitoring
+- ⚡ Charging status
+- 🌡️ Battery temperature
+- 💚 Battery health information
+- 📱 Simple and user-friendly interface
+- 🚀 Lightweight and easy to use
+
+Download
+
+Download the latest version of Volt Sense from the Releases section.
+
+Latest Version: Coming Soon
+
+Compatibility
+
+- Android devices
+
+Developer
+
+Sameer Das
+
+---
+
+Thank you for checking out Volt Sense! ⭐
