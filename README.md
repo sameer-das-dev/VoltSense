@@ -14,10 +14,17 @@ Volt Sense is a simple and smart battery monitoring app designed to help users k
 - 🚀 Lightweight and easy to use
 
 ## 📸 Screenshots
-<img width="307" height="796" alt="Screenshot 2026-12-01 125957" src="https://github.com/user-attachments/assets/6a1151c1-517a-4b5f-9251-385cf8c35556" />
-<img width="307" height="820" alt="Screenshot 2026-12-01 130755" src="https://github.com/user-attachments/assets/9b84300e-7584-4d3f-8021-7c008fe5c732" />
 
-## 📥 Download
+<table align="center">
+  <tr>
+    <td align="center">Live Dashboard</td>
+    <td align="center">Settings</td>
+  </tr>
+  <tr>
+    <td><img width="280" alt="Live Battery Dashboard" src="https://github.com/user-attachments/assets/6a1151c1-517a-4b5f-9251-385cf8c35556" /></td>
+    <td><img width="280" alt="Settings" src="https://github.com/user-attachments/assets/9b84300e-7584-4d3f-8021-7c008fe5c732" /></td>
+  </tr>
+</table>
 
 Download the latest version of Volt Sense from the [Releases](../../releases) section.
 
